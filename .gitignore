@@ -1,0 +1,10 @@
+# Resumes / personal documents — never commit
+*.pdf
+*.doc
+*.docx
+*.rtf
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
