@@ -38,6 +38,7 @@ Replaces the user's Naukri resume with a new file. Requires the shared prerequis
    - Success banner: `Resume has been successfully uploaded.`
    - The Resume section shows the **new filename** and `Uploaded on <date>`.
    If neither appears, re-check the file size/format and retry the upload once before reporting failure.
+   Note: when re-uploading a file with the **same filename** that is already on the profile (e.g. a repeat run), the banner may not appear — the Resume section's filename + `Uploaded on <date>` is then the reliable check.
 
 4. **Clean up.** Delete the staged copy from the temp root (`Remove-Item '<temp path>' -Force`).
 

@@ -42,6 +42,7 @@ Root skill for Naukri.com profile management. This is the **only registered skil
 | 1 | Resume update | `naukri-resume-update/SKILL.md` | New resume file (pdf/doc/docx/rtf, ≤ 2 MB) |
 | 2 | Key skills update | `naukri-key-skills-update/SKILL.md` | None — removes a few existing key skills and re-adds the exact same ones (activity simulation) |
 | 3 | Code360 daily MCQ | `naukri-code360-mcq/SKILL.md` | None — solves today's Problem of the Day MCQ (5 questions) and submits each |
+| 4 | Early access share interest | `naukri-early-access-share-interest/SKILL.md` | None — shares interest in AI / ML / DL / GenAI / Data Science early access roles; skips data-analyst, data-engineer, BPO/KPO, voice-process, staffing and non-tech-company roles |
 
 ## Running all procedures in order (full update)
 
