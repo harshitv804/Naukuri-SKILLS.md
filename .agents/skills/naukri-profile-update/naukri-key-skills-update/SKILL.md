@@ -41,7 +41,7 @@ Simulates an update to the Key Skills section so the profile shows recent activi
    - Read `ul#sugLst_keySkillSugg` items; click the `li` whose text matches the original **exactly** (`tools.browse.click` on `#sugOpt_keySkillSugg_N`).
    - Confirm the chip is back (data-id present) before the next skill.
 
-5. **Fallback for skills missing from Naukri's suggestion DB.** Some original chips (typically ones auto-extracted from the resume, e.g. "Streamlit") have **no autocomplete suggestion** — pressing Enter does NOT accept free text. To restore such a skill, use the component's own data path:
+5. **Fallback for skills missing from Naukri's suggestion DB.** Some original chips (typically ones auto-extracted from the resume, e.g. "Streamlit") have **no autocomplete suggestion** — pressing Enter does NOT accept free text. Confirmed Dec 2026: this also hits common skills whose only suggestion differs in wording or capitalization — "NLP" suggests only "Natural Language Processing", "LangChain" suggests only "Langchain". A variant suggestion is **not** an exact match (zero-net-change rule), so treat it as a fallback case. To restore such a skill, use the component's own data path:
    - Clone an existing editable chip's markup (`template.cloneNode(true)`), set `data-id="<Skill>_<lowercase>"`, `title`, and `span.tagTxt` text; insert it where the skill originally sat.
    - Set `#chipsVal.value` to the **complete original comma-separated list** (this is what save reads), then fire `input`/`change` events.
    - Verify length < 250 chars (Naukri's limit) and no duplicates before saving.
