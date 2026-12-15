@@ -5,7 +5,9 @@ description: Main entry point for managing and updating a Naukri.com profile thr
 
 # Naukri Profile Update
 
-Root skill for Naukri.com profile management. This is the only registered skill. Every procedure is bundled in this skill's folder as `naukri-<procedure>/SKILL.md`. When the skill loads, read the matching procedure file by path and follow it.
+Root skill for Naukri.com profile management. It bundles three procedures in its own folder as `naukri-<procedure>/SKILL.md`. When the skill loads, read the matching procedure file by path and follow it.
+
+Early access share interest is not one of these procedures. It is a separate root skill at `.agents/skills/naukri-early-access-share-interest/SKILL.md`; load it directly when the user asks for it.
 
 ## How bundled procedures work
 
@@ -42,7 +44,6 @@ Root skill for Naukri.com profile management. This is the only registered skill.
 | 1 | Resume update | `naukri-resume-update/SKILL.md` | New resume file (pdf/doc/docx/rtf, 2 MB or less) |
 | 2 | Key skills update | `naukri-key-skills-update/SKILL.md` | None. Removes a few existing key skills and re-adds the same ones (activity simulation) |
 | 3 | Code360 daily MCQ | `naukri-code360-mcq/SKILL.md` | None. Solves today's Problem of the Day MCQ (5 questions) and submits each |
-| 4 | Early access share interest | `naukri-early-access-share-interest/SKILL.md` | None. Shares interest in AI / ML / DL / GenAI / Data Science early access roles; skips data-analyst, data-engineer, BPO/KPO, voice-process, staffing and non-tech-company roles |
 
 ## Running all procedures in order (full update)
 
